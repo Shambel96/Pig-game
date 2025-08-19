@@ -44,13 +44,9 @@ The first player to reach the winning score wins! 🎉
 
 ## 📂 Project Structure
 
-├── index.html # Game layout
-├── style.css # Styling for the game
-└── script.js # JavaScript logic (roll, hold, switch turns, win condition)
-
-📸 Screenshots
-
-(Optional – Add screenshots of your Pig Game UI here)
+├── index.html...... # Game layout
+├── style.css .......# Styling for the game
+└── script.js .......# JavaScript logic (roll, hold, switch turns, win condition)
 
 ## 💡 Learning Objectives
 
